@@ -1,0 +1,6 @@
+{
+  "block.minecraftamongus.task_terminal": "Терминал заданий",
+  "item.minecraftamongus.emergency_button": "Кнопка экстренного собрания",
+  "message.minecraftamongus.task_terminal": "Прототип терминала: взаимодействие работает. Система заданий будет добавлена на следующем этапе.",
+  "message.minecraftamongus.meeting_prototype": "Прототип собрания: мультиплеерная система собраний пока не реализована."
+}

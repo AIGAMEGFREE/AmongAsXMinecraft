@@ -1,0 +1,6 @@
+{
+  "block.minecraftamongus.task_terminal": "Task Terminal",
+  "item.minecraftamongus.emergency_button": "Emergency Meeting Button",
+  "message.minecraftamongus.task_terminal": "Task terminal prototype: task interaction is ready for the next development stage.",
+  "message.minecraftamongus.meeting_prototype": "Emergency meeting prototype: the multiplayer meeting system is not implemented yet."
+}
